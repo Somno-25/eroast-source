@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds source.json (AltStore format) for the one app published through this repo's Releases.
-// The IPAs arrive from the app repo's build workflow (or by hand with `gh release create`).
+// Installers are read straight from the public app repo Somno-25/eroast-ios.
 //   GH_TOKEN            token used by `gh`
 //   GITHUB_REPOSITORY   owner/name of this repo
 //   DRY_RUN=1           print what would be written, write nothing
@@ -25,7 +25,7 @@ function parseVersion(release) {
   return { version: `${match[1]}.${match[2]}.${match[3]}`, build: match[4] || '0' };
 }
 
-const releases = JSON.parse(gh(['api', `repos/${slug}/releases?per_page=30`]))
+const releases = JSON.parse(gh(['api', `repos/Somno-25/eroast-ios/releases?per_page=30`]))
   .filter((release) => !release.draft && (release.assets || []).some((a) => a.name.toLowerCase().endsWith('.ipa')));
 
 const versions = releases.slice(0, config.keep).map((release) => {
