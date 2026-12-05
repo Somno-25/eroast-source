@@ -12,12 +12,28 @@
       "localizedDescription": "通过低功耗蓝牙读取 E-Meter 烘豆机的温度、计时、火力和风力，实时显示并画成曲线。只读，不发送控制指令。",
       "iconURL": "https://raw.githubusercontent.com/Somno-25/eroast-source/main/icon.png",
       "tintColor": "8C5A2B",
-      "version": "0.2.3",
-      "versionDate": "2026-12-05T18:11:00Z",
+      "version": "0.3.0",
+      "versionDate": "2026-12-05T19:01:00Z",
       "versionDescription": "**烘豆 ERoast 未签名 IPA**（用 Sideloadly + Apple ID 自签安装）。",
-      "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.2.3.15/ERoast-v0.2.3.15-unsigned.ipa",
-      "size": 267434,
+      "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.3.0.19/ERoast-v0.3.0.19-unsigned.ipa",
+      "size": 539919,
       "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "19",
+          "date": "2026-12-05T19:01:00Z",
+          "localizedDescription": "**烘豆 ERoast 未签名 IPA**（用 Sideloadly + Apple ID 自签安装）。",
+          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.3.0.19/ERoast-v0.3.0.19-unsigned.ipa",
+          "size": 539919
+        },
+        {
+          "version": "0.2.3",
+          "buildVersion": "16",
+          "date": "2026-12-05T18:25:12Z",
+          "localizedDescription": "**烘豆 ERoast 未签名 IPA**（用 Sideloadly + Apple ID 自签安装）。",
+          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.2.3.16/ERoast-v0.2.3.16-unsigned.ipa",
+          "size": 267432
+        },
         {
           "version": "0.2.3",
           "buildVersion": "15",
@@ -49,22 +65,6 @@
           "localizedDescription": "**烘豆 ERoast 未签名 IPA**（用 Sideloadly + Apple ID 自签安装）。",
           "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.2.0.9/ERoast-v0.2.0.9-unsigned.ipa",
           "size": 261706
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "8",
-          "date": "2026-12-05T17:37:40Z",
-          "localizedDescription": "**烘豆 ERoast 未签名 IPA**（用 Sideloadly + Apple ID 自签安装）。",
-          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.2.0.8/ERoast-v0.2.0.8-unsigned.ipa",
-          "size": 261706
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "7",
-          "date": "2026-12-05T17:28:00Z",
-          "localizedDescription": "**烘豆 ERoast 未签名 IPA**（用 Sideloadly + Apple ID 自签安装）。",
-          "downloadURL": "https://github.com/Somno-25/eroast-ios/releases/download/v0.1.0.7/ERoast-v0.1.0.7-unsigned.ipa",
-          "size": 203602
         }
       ]
     }
