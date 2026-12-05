@@ -1,8 +1,15 @@
 name: update-source
 
 on:
+  # 本仓库自己的 Release（现在安装包直接来自 eroast-ios 的 Releases，这种情况已经不用了）
   release:
     types: [published]
+  # eroast-ios 发布后发来的通知（需要它在仓库里配置访问令牌 FEED_TOKEN）
+  repository_dispatch:
+    types: [release-published]
+  schedule:
+    # 兜底：每小时刷新一次（UTC）
+    - cron: "41 * * * *"
   push:
     branches: [main]
     paths-ignore:
